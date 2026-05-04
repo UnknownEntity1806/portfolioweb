@@ -6,7 +6,7 @@ enableEmoji = true
 
 [params]
 description = "Sharing illustrations and freebies"
-logo = "assets/logotype2.png"
+logo = "assets/images/logotype2 purplewebp.webp"
 
 [security]
   enableInlineShortcodes = true

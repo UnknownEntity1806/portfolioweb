@@ -6,8 +6,15 @@
     <description>Recent content in Home on Unknown Entity 1806</description>
     <generator>Hugo</generator>
     <language>en-uk</language>
-    <lastBuildDate>Tue, 21 Apr 2026 15:41:20 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 04 May 2026 16:22:05 +0200</lastBuildDate>
     <atom:link href="https://unknownentity1806.page/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Updates: A time for relaxation</title>
+      <link>https://unknownentity1806.page/posts/may26/</link>
+      <pubDate>Mon, 04 May 2026 16:22:05 +0200</pubDate>
+      <guid>https://unknownentity1806.page/posts/may26/</guid>
+      <description>&lt;h3 id=&#34;hello-wave&#34;&gt;Hello &amp;#x1f44b;&lt;/h3&gt;&#xA;&lt;p&gt;It is time for me to give you another monthly update. Although the previous one was not really that long ago.&lt;/p&gt;&#xA;&lt;p&gt;The weather here in Spain has not been great the past few weeks. Which means that the plans I had to spend outside have not come to fruition.&lt;br&gt;&#xA;Instead I have spend more time behind the computer and playing around with HUGO. I have learned alot. Which has also motivated me to update the theme for this website to version 3.1: lilac-code! &amp;#x1f49c;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Updates for April 2026</title>
       <link>https://unknownentity1806.page/posts/apr26/</link>
@@ -44,18 +51,39 @@
       <description>In this first Draw &amp;amp; Chat I chat a little bit about my New Year Resolutions (or intentions) and show you the process of me drawing a chibi version of my original character Chloe.</description>
     </item>
     <item>
+      <title>Webdevelopment bookmarks</title>
+      <link>https://unknownentity1806.page/library/list1/</link>
+      <pubDate>Mon, 29 Dec 2025 08:30:00 -0700</pubDate>
+      <guid>https://unknownentity1806.page/library/list1/</guid>
+      <description>Master list of resources and bookmarks related to webdevelopment</description>
+    </item>
+    <item>
+      <title>Buttons 88x31 px</title>
+      <link>https://unknownentity1806.page/freebies/buttons/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://unknownentity1806.page/freebies/buttons/</guid>
+      <description>Decorate your own online space with these 88x31px buttons I made!</description>
+    </item>
+    <item>
       <title>Cloudy Day</title>
       <link>https://unknownentity1806.page/gallery/cloudyday/</link>
-      <pubDate>Sun, 01 Jan 2023 08:30:00 -0700</pubDate>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://unknownentity1806.page/gallery/cloudyday/</guid>
       <description>Dedicated to my OC Chloe Dae. A girly girl that loves the colour blue</description>
     </item>
     <item>
-      <title>Unknown Entity 1806</title>
-      <link>https://unknownentity1806.page/gallery/unknownentity1806/</link>
-      <pubDate>Sun, 01 Jan 2023 08:30:00 -0700</pubDate>
-      <guid>https://unknownentity1806.page/gallery/unknownentity1806/</guid>
-      <description>A collection of illustrations featuring my persona/mascot Unknown Entity 1806</description>
+      <title>Coloring Pages</title>
+      <link>https://unknownentity1806.page/freebies/coloringpages/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://unknownentity1806.page/freebies/coloringpages/</guid>
+      <description>These are coloring pages I made that you can use for free. I hope you enjoy them !</description>
+    </item>
+    <item>
+      <title>Layout Themes</title>
+      <link>https://unknownentity1806.page/freebies/layout-themes/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://unknownentity1806.page/freebies/layout-themes/</guid>
+      <description>These are full layouts that I coded/made complete with graphics I designed that are free for you to use on your own website</description>
     </item>
     <item>
       <title>Previous versions</title>
@@ -70,6 +98,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://unknownentity1806.page/about/unknown/</guid>
       <description>learn about my persona/mascot</description>
+    </item>
+    <item>
+      <title>Unknown Entity 1806</title>
+      <link>https://unknownentity1806.page/gallery/unknownentity1806/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://unknownentity1806.page/gallery/unknownentity1806/</guid>
+      <description>A collection of illustrations featuring my persona/mascot Unknown Entity 1806</description>
     </item>
     <item>
       <title>Webmaster</title>

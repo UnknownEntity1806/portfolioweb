@@ -1,10 +1,9 @@
 +++
 date = 2025-12-29T08:30:00-07:00
-draft = true
+draft = false
 title = 'Webdevelopment bookmarks'
 tags = ['bookmark', ]
 categories = [ 'list']
-freebies = false
 layout = 'mylist'
 modified = 2026-05-02T08:30:00-07:00
 summary = 'Master list of resources and bookmarks related to webdevelopment'

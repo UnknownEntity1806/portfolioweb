@@ -1,8 +1,7 @@
 +++
-draft = true
+draft = false
 title = 'Coloring Pages'
 tags = ['freebies', ]
-categories = [ 'null']
 freebies = true
 layout = 'page'
 summary = 'These are coloring pages I made that you can use for free. I hope you enjoy them !'

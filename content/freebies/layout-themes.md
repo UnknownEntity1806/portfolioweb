@@ -1,8 +1,7 @@
 +++
-draft = true
+draft = false
 title = 'Layout Themes'
 tags = ['freebies', ]
-categories = [ 'null']
 freebies = true
 layout = 'page'
 summary = 'These are full layouts that I coded/made complete with graphics I designed that are free for you to use on your own website'

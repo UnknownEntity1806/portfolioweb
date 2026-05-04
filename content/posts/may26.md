@@ -1,6 +1,6 @@
 +++
 date = '2026-05-04T16:22:05+02:00'
-draft = true
+draft = false
 title = 'Updates: A time for relaxation'
 tags = ['Newsletter', ]
 

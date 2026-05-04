@@ -1,9 +1,8 @@
 +++
 date = 2026-01-01T08:30:00-07:00
-draft = true
+draft = false
 title = 'Freebies'
-categories = [ 'null']
-freebies = false
+
 
 +++
 ## :heart_hands: Free stuff? Yes please!
