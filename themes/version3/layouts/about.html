@@ -1,0 +1,34 @@
+{{ define "main" }}
+<div class="about-head">
+  <div class="about-title"><h1>{{ .Title }}</h1></div>
+</div>
+
+<div class="about-content">
+  <div class="about-website">
+    <div class="about-website-title">
+      <span class="dot a"></span>
+      <span class="dot b"></span>
+      <span class="dot c"></span>
+      <span class="about-website-title-title">
+        About this website's current version <span class="blink"> _ </span>
+      </span>
+    </div>
+    <div class="about-website-body">{{ .Content }}</div>
+  </div>
+  <div class="about-flex">
+    {{ range first 3 (where site.RegularPages "Section" "about" ) }}
+    <section>
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+
+      {{ .Summary }}
+      <hr />
+      <a href="{{ .RelPermalink }}"> <span class="blink">> </span> read more</a>
+    </section>
+    {{ end }}
+  </div>
+
+  {{- partial "mybuttons" -}} {{- partial "Changelog" -}} {{- partial
+  "neighborhood" -}}
+</div>
+
+{{ end }}

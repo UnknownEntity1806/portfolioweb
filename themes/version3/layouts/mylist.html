@@ -1,0 +1,24 @@
+{{ define "main" }}
+  <div class="list-head">
+    <div class="list-title"><h1>{{ .Title }}</h1>
+
+  {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
+  {{ $dateHuman := .Date | time.Format ":date_long" }}
+  <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+</div></div>
+<div class="list-content">
+  {{ .Content }}
+
+
+  <hr>
+  
+  {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+
+  
+</div>
+<div class="back-to-parent"> 
+    {{ with .Parent }}
+  <a href="{{ .RelPermalink }}">Go to overview > {{ .LinkTitle }}</a>
+{{ end }}
+    </div>
+{{ end }}

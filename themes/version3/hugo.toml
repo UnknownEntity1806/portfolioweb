@@ -1,0 +1,47 @@
+baseURL = 'https://example.org/'
+locale = 'en-US'
+title = 'My New Hugo Project'
+
+[params]
+description = "Sharing illustrations and freebies"
+logo = "assets/logotype2.png"
+
+[security]
+  enableInlineShortcodes = true
+  [markup.goldmark.renderer]
+unsafe = true
+
+[menus]
+  [[menus.main]]
+    name = 'Home'
+    pageRef = '/'
+    weight = 10
+    
+     [[menus.main]]
+    name = 'About'
+    pageRef = '/about'
+    weight = 15
+
+  [[menus.main]]
+    name = 'Blog'
+    pageRef = '/posts'
+    weight = 20
+
+  [[menus.main]]
+    name = 'Galleries'
+    pageRef = '/gallery'
+    weight = 30
+
+  [[menus.main]]
+    name = 'Tags'
+    pageRef = '/tags'
+    weight =  40
+
+[module]
+  [module.hugoVersion]
+    extended = false
+    min = '0.146.0'
+
+[taxonomies]
+tag = "tags"
+category = "categories"

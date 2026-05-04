@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="content">
+  <div class="content-title-box">
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+  <div class="content-title"> <span class="blink">> </span>{{ .Title }} .txt</div>
+  </div>
+  <div class="content-body">
+  {{ .Content }}
+</div>
+
+</div>
+  {{ range .Pages }}
+    <section>
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ .Summary }}
+    </section>
+  {{ end }}
+{{ end }}

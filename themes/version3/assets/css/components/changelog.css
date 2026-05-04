@@ -1,0 +1,37 @@
+.changelog {
+  background: none;
+  margin: 0 auto;
+  padding-top: 10pt;
+  max-height: 150pt;
+  overflow: auto;
+  border-radius: 6pt;
+}
+
+.changelog-title {
+  background: var(--grey-light);
+  max-height: fit-content;
+  border: var(--grey) solid 1pt;
+  border-radius: 3pt;
+  top: 0;
+  color: var(--dark);
+  padding: 10px;
+}
+.title {
+  padding-left: 20px;
+  text-transform: uppercase;
+}
+
+.changelog-body {
+  background: var(--lilac-light);
+  border: var(--grey) solid 1pt;
+  border-top: 0px;
+  font-size: smaller;
+  padding: 10px;
+  max-height: 100px;
+  overflow: scroll;
+  margin-bottom: 20px;
+  color: var(--purple);
+  p {
+    padding-bottom: 1rem;
+  }
+}

@@ -1,0 +1,10 @@
+footer {
+  border-top: 1px solid var(--lilac);
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  padding-top: 2rem;
+  grid-area: footer;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--lilac-dark);
+}

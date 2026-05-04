@@ -1,0 +1,61 @@
+.about-head {
+  background-image: url("https://file.garden/aE7eugw0EBvaQzOF/assets/header.webp");
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: auto;
+}
+
+.about-title {
+  padding-top: 30pt;
+  padding-left: 30pt;
+  padding-bottom: 30pt;
+  color: var(--purple);
+  background-color: rgba(255, 255, 255, 0.519);
+}
+
+.about-content {
+  margin-top: 5pt;
+  padding: 20pt;
+  border: 1pt solid var(--aqua);
+}
+
+.about-flex {
+  display: flex;
+  gap: 5pt;
+}
+
+.about-website {
+  background: none;
+  margin: 0 auto;
+  padding-top: 10pt;
+  max-height: fit-content;
+  border-radius: 6pt;
+}
+
+.about-website-title {
+  background: var(--grey-light);
+  max-height: fit-content;
+  border: var(--grey) solid 1pt;
+  border-radius: 3pt;
+  top: 0;
+  color: var(--dark);
+  padding: 10px;
+}
+.about-website-title-title {
+  padding-left: 20px;
+  text-transform: uppercase;
+}
+
+.about-website-body {
+  background: var(--lilac-light);
+  border: var(--grey) solid 1pt;
+  border-top: 0px;
+  font-size: smaller;
+  padding: 10px;
+  max-height: fit-content;
+  margin-bottom: 20px;
+  color: var(--purple);
+  p {
+    padding-bottom: 1rem;
+  }
+}

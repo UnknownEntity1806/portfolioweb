@@ -1,0 +1,65 @@
+header {
+  grid-area: header;
+  color: var(--lilac-dark);
+  background-blend-mode: overlay;
+  margin-top: 2rem;
+  h3 {
+    margin-bottom: 2rem;
+  }
+}
+#header {
+  border-bottom: 1px solid var(--lilac);
+  margin-bottom: 0.4rem;
+  width: 100%;
+}
+
+#logo {
+  height: auto;
+  border:0;
+  padding: 0;
+  margin: 0;
+  
+}
+#nav {
+  background-color: var(--lilac-light);
+  border: 1px solid var(--lilac);
+  border-radius: 3px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  padding: 0.3rem;
+  
+
+  ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    background-image: url(https://file.garden/aE7eugw0EBvaQzOF/assets/divider-lila.webp);
+    background-repeat: no-repeat;
+    background: contain;
+    padding: 5px 10px;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    transition: all 0.2s ease-in-out;
+    &:hover {
+      border-color: var(--grey);
+      background-color: var(--grey-light);
+    }
+    a {
+      color: var(--purple);
+      text-decoration: none;
+      font-weight: bold;
+      text-shadow:
+        #f0f0f0 2px 2px 0,
+        #f0f0f0 -1px -1px 0,
+        #f0f0f0 -1px 1px 0,
+        #f0f0f0 2px -1px 0;
+    }
+  }
+}

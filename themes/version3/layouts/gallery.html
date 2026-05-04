@@ -1,0 +1,25 @@
+{{ define "main" }}
+<div class="gallery-head">
+  <div class="gallery-title">
+    Gallery <span class="blink">></span>
+    <h1>{{ .Title }}</h1>
+
+  
+  </div>
+</div>
+<div class="gallery-content">
+  <div id="top"></div>
+  {{ .Content }}
+  <hr />
+  <div class="gallery">
+    {{ if eq .RelPermalink "/gallery/cloudyday/" }} {{ partial "galleries/cloudy-gallery" }}
+    {{ else if eq .RelPermalink "/gallery/unknownentity1806/" }} {{ partial "galleries/entity-gallery" }}
+   {{ else }}
+   say nothing
+    {{ end }}
+  </div>
+  <hr />
+  <div class="back-to-top"><a href="#top">Go back to top</a></div>
+</div>
+
+{{ end }}

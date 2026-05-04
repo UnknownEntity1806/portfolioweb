@@ -1,0 +1,38 @@
+{{ define "main" }}
+<div class="content">
+  <div class="content-title-box">
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+    <div class="content-title"> <span class="blink">> </span>{{ .Title }} .txt</div>
+  </div>
+  <div class="content-body">
+  {{ .Content }} </div>
+    {{- partial "webring" -}}
+
+</div>
+{{- partial "Changelog" -}}
+
+<div class="me-section">
+  {{- partial "mybuttons" -}}
+  {{- partial "currently" -}}
+  
+</div> 
+<h2> Latest blog updates:</h2>
+<div class="latest-content">
+ 
+{{ range first 3 (where site.RegularPages.ByDate.Reverse "Section" "posts" ) }}
+<section>
+  <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+  <h4>{{ .Page.Date.Format "02 Jan 2006"}}</h4>
+  
+  {{ .Summary }}
+  <hr>
+  <a href="{{ .RelPermalink }}"> <span class="blink">> </span> read more</a>
+</section>
+{{ end }} 
+</div>
+
+
+
+{{ end }}
